@@ -1,0 +1,315 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Late Night Brew - Degenerate Scholar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Be+Vietnam+Pro:wght@400;700&amp;family=Space+Mono&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+                "surface-dim": "#151312",
+                "primary-container": "#2c1810",
+                "secondary-fixed-dim": "#d4c69f",
+                "inverse-primary": "#74584e",
+                "surface-container": "#221f1e",
+                "inverse-on-surface": "#33302e",
+                "primary-fixed-dim": "#e3bfb2",
+                "on-secondary-fixed": "#221b03",
+                "secondary": "#d4c69f",
+                "outline": "#9c8e89",
+                "on-background": "#e8e1df",
+                "primary": "#e3bfb2",
+                "on-surface": "#e8e1df",
+                "tertiary-container": "#2c1900",
+                "on-surface-variant": "#d3c3be",
+                "outline-variant": "#504440",
+                "background": "#151312",
+                "on-primary-fixed": "#2a170f",
+                "surface-tint": "#e3bfb2",
+                "primary-fixed": "#ffdbce",
+                "error": "#ffb4ab",
+                "on-primary-container": "#9e7e73",
+                "secondary-container": "#52482b",
+                "surface-container-high": "#2d2928",
+                "on-secondary-container": "#c5b892",
+                "error-container": "#93000a",
+                "on-error-container": "#ffdad6",
+                "on-tertiary": "#462a00",
+                "on-secondary": "#383015",
+                "on-primary": "#422b22",
+                "surface-container-lowest": "#100e0d",
+                "tertiary-fixed": "#ffddb6",
+                "on-error": "#690005",
+                "on-tertiary-fixed-variant": "#643f00",
+                "on-secondary-fixed-variant": "#4f4629",
+                "inverse-surface": "#e8e1df",
+                "surface": "#151312",
+                "surface-container-highest": "#383433",
+                "surface-container-low": "#1e1b1a",
+                "surface-bright": "#3c3837",
+                "on-tertiary-container": "#b87702",
+                "secondary-fixed": "#f0e2ba",
+                "on-primary-fixed-variant": "#5a4137",
+                "on-tertiary-fixed": "#2a1800",
+                "tertiary": "#ffb95a",
+                "surface-variant": "#383433",
+                "tertiary-fixed-dim": "#ffb95a"
+        },
+        "borderRadius": {
+                "DEFAULT": "1rem",
+                "lg": "2rem",
+                "xl": "3rem",
+                "full": "9999px"
+        },
+        "spacing": {
+                "section-gap": "40px",
+                "container-padding": "24px",
+                "unit": "8px",
+                "stack-gap": "16px"
+        },
+        "fontFamily": {
+                "body-lg": [
+                        "Be Vietnam Pro"
+                ],
+                "label-caps": [
+                        "Be Vietnam Pro"
+                ],
+                "label-mono": [
+                        "Space Mono"
+                ],
+                "headline-lg-mobile": [
+                        "Anton"
+                ],
+                "display-degen": [
+                        "Anton"
+                ],
+                "body-md": [
+                        "Be Vietnam Pro"
+                ],
+                "headline-lg": [
+                        "Anton"
+                ]
+        },
+        "fontSize": {
+                "body-lg": [
+                        "18px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "label-caps": [
+                        "12px",
+                        {
+                                "lineHeight": "1.2",
+                                "letterSpacing": "0.1em",
+                                "fontWeight": "700"
+                        }
+                ],
+                "label-mono": [
+                        "12px",
+                        {
+                                "lineHeight": "1.4",
+                                "letterSpacing": "0.05em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg-mobile": [
+                        "28px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "400"
+                        }
+                ],
+                "display-degen": [
+                        "48px",
+                        {
+                                "lineHeight": "1.1",
+                                "letterSpacing": "0.02em",
+                                "fontWeight": "400"
+                        }
+                ],
+                "body-md": [
+                        "16px",
+                        {
+                                "lineHeight": "1.6",
+                                "fontWeight": "400"
+                        }
+                ],
+                "headline-lg": [
+                        "32px",
+                        {
+                                "lineHeight": "1.2",
+                                "fontWeight": "400"
+                        }
+                ]
+        }
+},
+    },
+  }
+</script>
+<style>
+  .amber-glow {
+    box-shadow: 0 0 20px rgba(255, 179, 71, 0.2);
+  }
+  .amber-glow-hover:hover {
+    box-shadow: 0 0 30px rgba(255, 179, 71, 0.4);
+  }
+  .text-amber {
+    color: #FFB347;
+  }
+  .bg-amber {
+    background-color: #FFB347;
+  }
+  .coffee-steam {
+    animation: steam 2s infinite ease-in-out alternate;
+  }
+  @keyframes steam {
+    0% { transform: translateY(0) scale(1); opacity: 0.8; }
+    100% { transform: translateY(-10px) scale(1.2); opacity: 0.2; }
+  }
+  
+  [contenteditable="true"]:empty:before {
+    content: attr(placeholder);
+    color: #d3c3be;
+    opacity: 0.5;
+    pointer-events: none;
+    display: block; /* For Firefox */
+  }
+</style>
+<script src="../navbar.js" defer></script>
+</head>
+<body data-nav-page="editor" class="bg-background text-on-surface overflow-hidden h-screen font-body-md text-body-md">
+<!-- Background Shader -->
+<!-- Shell Layout -->
+<div class="flex h-full w-full">
+<!-- Side Nav (Desktop) -->
+<nav class="hidden lg:flex flex-col fixed left-0 top-0 h-full p-6 z-40 gap-section-gap bg-surface-container shadow-[10px_0_30px_rgba(0,0,0,0.5)] w-64 rounded-r-lg">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary">
+<img class="w-full h-full object-cover" data-alt="A stylized portrait of a scholarly ape in a dimly lit, espresso-scented basement. Warm amber lighting highlights its features, creating a high-contrast, cozy yet edgy crypto atmosphere. The style is detailed digital art with organic textures." src="https://lh3.googleusercontent.com/aida/AEtjO1U9TleBg84dw7tzCZB7coNVH14wB1QVRSMsBLeiHInL6C0vJn06MYGFpMiCZZVavRob0k3qmYdPbf8YD6Mvi68N4-ygWfSGmhC-LexvdM5WYTpc7ghvxeTDRZTYtWViFzi0SvmH-cnA56sGLhAWUB86nI-6CfkHxdkaWZVa1aXb7o7s9BxYb6q_EwjXBFoK_6-PDhsvBUPTZ2olXqVbt1Ab0E2StAty9F4jocT6xoiiN82UcsXlNEVhgj3A">
+</div>
+<div>
+<h2 class="font-display-degen text-primary text-2xl">Degen Scholar</h2>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Writing Streak: 5 Days</p>
+</div>
+</div>
+<div class="flex-1 flex flex-col gap-2">
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high hover:bg-surface-container-highest transition-all rounded-xl" href="../index.html_dashboard/code.html">
+<span class="material-symbols-outlined">coffee</span>
+<span class="font-label-caps text-label-caps">Dashboard</span>
+</a>
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high hover:bg-surface-container-highest transition-all rounded-xl" href="../calendar.html_moon_cycle/code.html">
+<span class="material-symbols-outlined">dark_mode</span>
+<span class="font-label-caps text-label-caps">Moon Cycle</span>
+</a>
+<a class="bg-primary-container text-primary rounded-xl font-bold flex items-center gap-stack-gap px-4 py-3 active:scale-[0.98]" href="../editor.html_journal/code.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+<span class="font-label-caps text-label-caps">Journal/Editor</span>
+</a>
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high hover:bg-surface-container-highest transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-caps text-label-caps">Settings</span>
+</a>
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high hover:bg-surface-container-highest transition-all rounded-xl" href="../portfolio.html_minted_portfolio/code.html"><span class="material-symbols-outlined">account_balance</span><span class="font-label-caps text-label-caps">Portfolio</span></a><a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high hover:bg-surface-container-highest transition-all rounded-xl" href="../feed.html_coffee_shop/code.html"><span class="material-symbols-outlined">local_cafe</span><span class="font-label-caps text-label-caps">Coffee Shop</span></a></div>
+<button class="bg-amber text-[#2c1810] rounded-full py-3 px-6 font-headline-lg-mobile text-headline-lg-mobile amber-glow amber-glow-hover transition-all w-full mt-auto mb-4">
+        New Entry
+      </button>
+<div class="flex flex-col gap-2 pt-4 border-t border-outline-variant/30">
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-2 hover:bg-surface-container-high transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-label-caps text-label-caps">Support</span>
+</a>
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-2 hover:bg-surface-container-high transition-all rounded-xl" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-caps text-label-caps">Logout</span>
+</a>
+</div>
+</nav>
+<!-- Top Nav (Mobile) -->
+<header class="lg:hidden fixed top-0 w-full z-50 flex justify-between items-center px-container-padding h-16 bg-surface-dim/80 border-b border-outline-variant/30 shadow-[0_0_20px_rgba(255,179,71,0.1)] backdrop-blur-xl">
+<div class="font-display-degen text-display-degen text-primary tracking-tight text-3xl">Degenerate Scholar</div>
+<div class="flex gap-4">
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">sensors</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 h-full flex flex-col relative w-full max-w-[1024px] mx-auto px-container-padding pt-24 md:pt-12 pb-24 md:pl-72 overflow-y-auto custom-scrollbar">
+<div class="flex justify-between items-end mb-section-gap">
+<div class="flex flex-col gap-2">
+<span class="font-label-mono text-label-mono text-tertiary opacity-80 uppercase tracking-widest">Midnight Session</span>
+<input class="bg-transparent border-none p-0 font-display-degen text-display-degen md:text-5xl lg:text-7xl text-primary focus:ring-0 w-full placeholder-outline-variant" placeholder="Entry Title..." type="text" value="LATE NIGHT BREW">
+</div>
+<!-- Coffee Animation -->
+<div class="relative w-16 h-16 hidden md:block">
+<span class="material-symbols-outlined text-tertiary text-4xl absolute bottom-0 left-1/2 -translate-x-1/2">coffee</span>
+<div class="absolute top-2 left-1/2 -translate-x-1/2 flex gap-1">
+<div class="w-1 h-4 bg-tertiary rounded-full opacity-60 coffee-steam" style="animation-delay: 0s;"></div>
+<div class="w-1 h-5 bg-tertiary rounded-full opacity-40 coffee-steam" style="animation-delay: 0.3s;"></div>
+<div class="w-1 h-3 bg-tertiary rounded-full opacity-50 coffee-steam" style="animation-delay: 0.6s;"></div>
+</div>
+</div>
+</div>
+<!-- Editor Container -->
+<div class="flex-1 flex flex-col bg-surface-container-high/80 rounded-3xl border border-outline-variant/30 backdrop-blur-md relative amber-glow overflow-hidden mb-section-gap">
+<!-- Floating Format Bar -->
+<div class="absolute top-6 left-1/2 -translate-x-1/2 bg-surface-container border border-outline-variant rounded-full px-4 py-2 flex items-center gap-4 shadow-lg shadow-black/50 z-10 transition-opacity opacity-50 hover:opacity-100">
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1 rounded hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-xl">format_bold</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1 rounded hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-xl">format_italic</span>
+</button>
+<div class="w-px h-5 bg-outline-variant/50"></div>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1 rounded hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-xl">format_list_bulleted</span>
+</button>
+<button class="text-on-surface-variant hover:text-primary transition-colors p-1 rounded hover:bg-surface-container-highest">
+<span class="material-symbols-outlined text-xl">link</span>
+</button>
+</div>
+<!-- Meta Tags / Chips -->
+<div class="flex gap-2 p-6 pb-2">
+<span class="bg-tertiary/10 text-tertiary px-3 py-1 rounded-full font-label-caps text-label-caps border border-tertiary/20">#ETH</span>
+<span class="bg-error/10 text-error px-3 py-1 rounded-full font-label-caps text-label-caps border border-error/20">Bearish Sentiment</span>
+</div>
+<!-- Rich Text Area -->
+<div class="flex-1 p-6 md:px-12 md:py-10 outline-none overflow-y-auto font-body-lg text-body-lg text-on-surface/90 leading-relaxed custom-scrollbar" placeholder="The charts are bleeding, but the espresso is strong. Tonight, we look at the on-chain metrics...">The charts are bleeding, but the espresso is strong. Tonight, we look at the on-chain metrics...
+        
+        <br><br>
+        Liquidity is draining from the alt-pools faster than I can brew this next cup. But there's a signal in the noise if you stare long enough at the candle wicks.
+        </div>
+</div>
+<!-- Footer Action -->
+<div class="flex justify-end items-center sticky bottom-0 bg-gradient-to-t from-background via-background/90 to-transparent pt-8 pb-4">
+<a class="bg-amber text-[#2c1810] rounded-full py-4 px-10 font-headline-lg-mobile text-headline-lg-mobile tracking-wide flex items-center gap-3 amber-glow amber-glow-hover transition-all active:scale-95 shadow-[0_0_30px_rgba(255,179,71,0.3)]" href="../portfolio.html_minted_portfolio/code.html">MINT ENTRY <span class="material-symbols-outlined">workspace_premium</span></a>
+</div>
+</main>
+</div>
+<style>
+    /* Custom Scrollbar for editor to fit cozy vibe */
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 8px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background: #383433; /* surface-variant */
+      border-radius: 4px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #504440; /* outline-variant */
+    }
+  </style>
+</body></html>

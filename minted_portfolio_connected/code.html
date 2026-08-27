@@ -1,0 +1,322 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Degenerate Scholar - Minted Portfolio</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "inverse-surface": "#e8e1df",
+                        "secondary-container": "#52482b",
+                        "secondary-fixed-dim": "#d4c69f",
+                        "on-surface": "#e8e1df",
+                        "surface-dim": "#151312",
+                        "on-tertiary-fixed-variant": "#643f00",
+                        "on-primary-fixed-variant": "#5a4137",
+                        "surface-container-lowest": "#100e0d",
+                        "surface-bright": "#3c3837",
+                        "on-tertiary-fixed": "#2a1800",
+                        "error": "#ffb4ab",
+                        "on-background": "#e8e1df",
+                        "primary-fixed-dim": "#e3bfb2",
+                        "on-primary-fixed": "#2a170f",
+                        "on-tertiary": "#462a00",
+                        "inverse-primary": "#74584e",
+                        "surface-container-highest": "#383433",
+                        "on-primary-container": "#9e7e73",
+                        "on-surface-variant": "#d3c3be",
+                        "surface-container": "#221f1e",
+                        "outline": "#9c8e89",
+                        "background": "#151312",
+                        "primary": "#e3bfb2",
+                        "surface": "#151312",
+                        "inverse-on-surface": "#33302e",
+                        "on-secondary-fixed": "#221b03",
+                        "on-secondary-container": "#c5b892",
+                        "outline-variant": "#504440",
+                        "tertiary-container": "#2c1900",
+                        "secondary-fixed": "#f0e2ba",
+                        "secondary": "#d4c69f",
+                        "on-error": "#690005",
+                        "on-secondary-fixed-variant": "#4f4629",
+                        "tertiary-fixed": "#ffddb6",
+                        "error-container": "#93000a",
+                        "primary-container": "#2c1810",
+                        "primary-fixed": "#ffdbce",
+                        "surface-tint": "#e3bfb2",
+                        "on-tertiary-container": "#b87702",
+                        "surface-container-high": "#2d2928",
+                        "on-error-container": "#ffdad6",
+                        "tertiary-fixed-dim": "#ffb95a",
+                        "on-secondary": "#383015",
+                        "tertiary": "#ffb95a",
+                        "surface-container-low": "#1e1b1a",
+                        "on-primary": "#422b22",
+                        "surface-variant": "#383433"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "section-gap": "40px",
+                        "stack-gap": "16px",
+                        "unit": "8px",
+                        "container-padding": "24px"
+                    },
+                    fontFamily: {
+                        "body-lg": ["Be Vietnam Pro", "sans-serif"],
+                        "headline-lg-mobile": ["Anton", "sans-serif"],
+                        "label-mono": ["Space Mono", "monospace"],
+                        "body-md": ["Be Vietnam Pro", "sans-serif"],
+                        "display-degen": ["Anton", "sans-serif"],
+                        "headline-lg": ["Anton", "sans-serif"],
+                        "label-caps": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    fontSize: {
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "fontWeight": "400" }],
+                        "label-mono": ["12px", { "lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-degen": ["48px", { "lineHeight": "1.1", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .amber-glow {
+            box-shadow: 0 4px 20px -5px rgba(255, 179, 71, 0.1);
+        }
+        .amber-glow-hover:hover {
+            box-shadow: 0 8px 30px -5px rgba(255, 179, 71, 0.2);
+        }
+        .blinking-cursor {
+            display: inline-block;
+            width: 8px;
+            height: 1.2em;
+            background-color: #ffb95a;
+            vertical-align: text-bottom;
+            animation: blink 1s step-end infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+    </style>
+<script src="../navbar.js" defer></script>
+</head>
+<body data-nav-page="portfolio" class="bg-background text-on-surface font-body-md antialiased min-h-screen flex selection:bg-tertiary/30 selection:text-tertiary">
+<!-- Mobile TopAppBar (Rendered only on small screens) -->
+<header class="md:hidden bg-surface/80 dark:bg-surface/80 backdrop-blur-xl fixed top-0 w-full z-50 bg-surface-container-low/50 shadow-[0_4px_20px_-5px_rgba(255,179,71,0.1)] shadow-sm flex justify-between items-center px-container-padding py-unit h-20">
+<div class="flex items-center gap-2">
+<img alt="Scholar Profile Avatar" class="w-10 h-10 rounded-full border border-outline-variant/30" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6EzdDddTzp977wEkNgDIVeJl7JcTqHG-lmF9Z-RNt2ZjcM_K28IhgqvKOHq7XLCZ6JNIQCLhOgwV6qbFEfbF6chF6Th4e-0DBhVxRAAah7FfZJNBuwqzvaUurpIkLTIwNxj8qqosR09UZ9sPgNLCzoafK8gzib8h8c6uO17SjjGpOYQHKwwBXngn_iEyhfF0lpchU1n3Q9FdJDdGGPUPztjlVypEy1pq6w0A-PuFH1o2DSNV9VERCGA">
+<span class="font-display-degen text-display-degen text-primary tracking-tight text-2xl">Degenerate Scholar</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</button>
+<button class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">sensors</span>
+</button>
+<button class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</header>
+<!-- Desktop SideNavBar -->
+<nav class="hidden md:flex bg-surface-container-lowest dark:bg-surface-container-lowest fixed left-0 h-full w-64 z-40 bg-surface-container-lowest shadow-[10px_0_30px_-15px_rgba(255,179,71,0.15)] shadow-xl flex-col py-8 border-r border-outline-variant/20">
+<!-- Header -->
+<div class="px-6 mb-10 flex flex-col items-center text-center">
+<div class="w-20 h-20 rounded-full bg-surface-container-high border border-outline-variant/30 flex items-center justify-center mb-4 overflow-hidden">
+<img alt="Scholar Logo" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AEtjO1U9TleBg84dw7tzCZB7coNVH14wB1QVRSMsBLeiHInL6C0vJn06MYGFpMiCZZVavRob0k3qmYdPbf8YD6Mvi68N4-ygWfSGmhC-LexvdM5WYTpc7ghvxeTDRZTYtWViFzi0SvmH-cnA56sGLhAWUB86nI-6CfkHxdkaWZVa1aXb7o7s9BxYb6q_EwjXBFoK_6-PDhsvBUPTZ2olXqVbt1Ab0E2StAty9F4jocT6xoiiN82UcsXlNEVhgj3A">
+</div>
+<h1 class="font-display-degen text-display-degen text-primary text-3xl leading-none mb-1">Degenerate Scholar</h1>
+<p class="font-body-md text-body-md text-on-surface-variant text-sm">Late-night Reflections</p>
+</div>
+<!-- Main Nav Links -->
+<div class="flex-1 overflow-y-auto flex flex-col gap-2">
+<a class="text-on-surface-variant hover:text-on-surface px-4 py-3 mx-2 flex items-center gap-stack-gap hover:bg-surface-container-high rounded-xl transition-all active:translate-x-1 transition-transform" href="../index.html_dashboard/code.html">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body-lg text-body-lg">Dashboard</span>
+</a>
+<a class="text-on-surface-variant hover:text-on-surface px-4 py-3 mx-2 flex items-center gap-stack-gap hover:bg-surface-container-high rounded-xl transition-all active:translate-x-1 transition-transform" href="../editor.html_journal/code.html">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-body-lg text-body-lg">Journal</span>
+</a>
+<a class="text-on-surface-variant hover:text-on-surface px-4 py-3 mx-2 flex items-center gap-stack-gap hover:bg-surface-container-high rounded-xl transition-all active:translate-x-1 transition-transform" href="../calendar.html_moon_cycle/code.html">
+<span class="material-symbols-outlined">brightness_4</span>
+<span class="font-body-lg text-body-lg">Moon Cycle</span>
+</a>
+<a class="text-primary bg-primary-container/20 rounded-xl px-4 py-3 mx-2 flex items-center gap-stack-gap hover:bg-surface-container-high transition-all active:translate-x-1 transition-transform" href="../portfolio.html_minted_portfolio/code.html">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+<span class="font-body-lg text-body-lg font-bold">Portfolio</span>
+</a>
+<a class="text-on-surface-variant hover:text-on-surface px-4 py-3 mx-2 flex items-center gap-stack-gap hover:bg-surface-container-high rounded-xl transition-all active:translate-x-1 transition-transform" href="../feed.html_coffee_shop/code.html">
+<span class="material-symbols-outlined">local_cafe</span>
+<span class="font-body-lg text-body-lg">Coffee Shop</span>
+</a>
+</div>
+<!-- CTA -->
+<div class="px-4 mt-6 mb-6">
+<button class="w-full bg-[#FFB347] text-[#151312] rounded-full py-3 font-headline-lg text-xl uppercase tracking-wider hover:shadow-[0_0_15px_rgba(255,179,71,0.5)] transition-shadow duration-300">
+                Mint New Entry
+            </button>
+</div>
+<!-- Footer Links -->
+<div class="mt-auto border-t border-outline-variant/20 pt-4 flex flex-col gap-1">
+<a class="text-on-surface-variant hover:text-on-surface px-4 py-2 mx-2 flex items-center gap-stack-gap hover:bg-surface-container-high rounded-xl transition-all text-sm" href="#">
+<span class="material-symbols-outlined text-sm">settings_ethernet</span>
+<span class="font-body-md text-sm">Wallet Settings</span>
+</a>
+<a class="text-on-surface-variant hover:text-on-surface px-4 py-2 mx-2 flex items-center gap-stack-gap hover:bg-surface-container-high rounded-xl transition-all text-sm" href="#">
+<span class="material-symbols-outlined text-sm">logout</span>
+<span class="font-body-md text-sm">Log Out</span>
+</a>
+</div>
+</nav>
+<!-- Main Content Area -->
+<main class="flex-1 md:ml-64 pt-24 md:pt-12 px-container-padding pb-section-gap min-h-screen">
+<div class="max-w-[1024px] mx-auto">
+<!-- Page Header -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-section-gap gap-6">
+<div>
+<h2 class="font-display-degen text-display-degen text-on-surface md:text-6xl mb-2">Minted Portfolio</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">Your permanent ledger of late-night theories and chaotic trades.</p>
+</div>
+</div>
+<!-- Search & Filters -->
+<div class="flex flex-col md:flex-row justify-between items-center bg-surface-container rounded-2xl p-4 mb-stack-gap amber-glow border border-outline-variant/20 gap-4">
+<!-- Search -->
+<div class="relative w-full md:w-1/2 flex items-center bg-surface-dim rounded-xl px-4 py-3 border border-outline-variant/30 focus-within:border-tertiary transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant mr-3">search</span>
+<input class="bg-transparent border-none outline-none text-on-surface font-body-lg w-full placeholder-on-surface-variant/50 focus:ring-0 p-0" placeholder="Scour the Archives..." type="text">
+<span class="blinking-cursor ml-1"></span>
+</div>
+<!-- Filters -->
+<div class="flex gap-2 w-full md:w-auto overflow-x-auto pb-2 md:pb-0 hide-scrollbar">
+<button class="px-4 py-2 rounded-full bg-tertiary/10 text-tertiary border border-tertiary/30 font-label-caps text-label-caps whitespace-nowrap hover:bg-tertiary/20 transition-colors">
+                        ALL ENTRIES
+                    </button>
+<button class="px-4 py-2 rounded-full bg-surface-dim text-on-surface-variant border border-outline-variant/30 font-label-caps text-label-caps whitespace-nowrap hover:bg-surface-container-high transition-colors flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-emerald-500"></span> BULLISH
+                    </button>
+<button class="px-4 py-2 rounded-full bg-surface-dim text-on-surface-variant border border-outline-variant/30 font-label-caps text-label-caps whitespace-nowrap hover:bg-surface-container-high transition-colors flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-red-500"></span> BEARISH
+                    </button>
+</div>
+</div>
+<!-- Portfolio Grid (Bento style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1: Bullish -->
+<article class="bg-surface-container rounded-3xl p-[32px] relative overflow-hidden flex flex-col amber-glow-hover transition-all duration-300 border border-inverse-surface/5 group col-span-1 md:col-span-2 lg:col-span-2 min-h-[300px]">
+<!-- Hype Label Overlay -->
+<div class="absolute -right-6 top-8 transform rotate-12 bg-emerald-500/10 text-emerald-400 font-headline-lg text-xl px-8 py-1 border border-emerald-500/20 opacity-80 z-10 pointer-events-none">
+                        BULLISH THOUGHTS
+                    </div>
+<div class="flex justify-between items-start mb-6 relative z-20">
+<span class="font-label-mono text-label-mono text-on-surface-variant bg-surface-dim px-3 py-1 rounded-md border border-outline-variant/30">
+                            Oct 24, 2023 • 03:14 AM
+                        </span>
+<div class="flex items-center gap-2 font-label-mono text-label-mono text-tertiary bg-tertiary/10 px-3 py-1 rounded-md border border-tertiary/20">
+<span class="material-symbols-outlined text-[14px]">local_gas_station</span>
+                            42 Gwei
+                        </div>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-4 leading-tight relative z-20 group-hover:text-tertiary transition-colors">
+                        The Espresso Induced Awakening on Layer 2 Scaling
+                    </h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant line-clamp-3 mb-6 flex-grow relative z-20">
+                        Sitting in the dark, the fourth shot of espresso finally kicked in. I'm looking at the mempool data and it's obvious. The rotation into optimistic rollups isn't just a narrative, it's a fundamental shift in liquidity architecture.
+                    </p>
+<div class="mt-auto border-t border-outline-variant/20 pt-4 flex justify-between items-center relative z-20">
+<span class="font-label-mono text-[10px] text-outline truncate w-48">Hash: 0x8f4c...b9a2</span>
+<button class="text-tertiary hover:text-tertiary-fixed transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</article>
+<!-- Card 2: Bearish -->
+<article class="bg-surface-container rounded-3xl p-[32px] relative overflow-hidden flex flex-col amber-glow-hover transition-all duration-300 border border-inverse-surface/5 group min-h-[300px]">
+<!-- Hype Label Overlay -->
+<div class="absolute -right-4 top-10 transform rotate-12 bg-red-500/10 text-red-400 font-headline-lg text-lg px-8 py-1 border border-red-500/20 opacity-60 z-10 pointer-events-none">
+                        BEAR TRAP
+                    </div>
+<div class="flex justify-between items-start mb-6 relative z-20">
+<span class="font-label-mono text-label-mono text-on-surface-variant bg-surface-dim px-3 py-1 rounded-md border border-outline-variant/30">
+                            Oct 22, 2023
+                        </span>
+</div>
+<h3 class="font-headline-lg text-2xl text-on-surface mb-4 leading-tight relative z-20 group-hover:text-tertiary transition-colors">
+                        Memecoin Exhaustion
+                    </h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-4 mb-6 flex-grow relative z-20">
+                        The charts look heavy. Too many derivatives of derivatives. The ambient liquidity is drying up while attention fractures. Preparing to scale out of high beta plays and return to defensive staging.
+                    </p>
+<div class="mt-auto border-t border-outline-variant/20 pt-4 flex justify-between items-center relative z-20">
+<span class="font-label-mono text-[10px] text-outline">Fee: 0.002 ETH</span>
+</div>
+</article>
+<!-- Card 3: Neutral/Reflection -->
+<article class="bg-surface-container rounded-3xl p-[32px] relative overflow-hidden flex flex-col amber-glow-hover transition-all duration-300 border border-inverse-surface/5 group min-h-[300px]">
+<div class="flex justify-between items-start mb-6 relative z-20">
+<span class="font-label-mono text-label-mono text-on-surface-variant bg-surface-dim px-3 py-1 rounded-md border border-outline-variant/30">
+                            Oct 18, 2023
+                        </span>
+</div>
+<h3 class="font-headline-lg text-2xl text-on-surface mb-4 leading-tight relative z-20 group-hover:text-tertiary transition-colors">
+                        Philosophical Staking
+                    </h3>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-4 mb-6 flex-grow relative z-20">
+                        What does it mean to commit capital to a consensus mechanism? Beyond the APY, it's a vote of confidence in a decentralized future state. Staring at the terminal, wondering if the yield justifies the existential risk.
+                    </p>
+<div class="mt-auto border-t border-outline-variant/20 pt-4 flex justify-between items-center relative z-20">
+<span class="font-label-mono text-[10px] text-outline">Minted on Arbitrum</span>
+</div>
+</article>
+<!-- Card 4: Actionable -->
+<article class="bg-surface-container rounded-3xl p-[32px] relative overflow-hidden flex flex-col amber-glow-hover transition-all duration-300 border border-inverse-surface/5 group col-span-1 md:col-span-2 lg:col-span-2 min-h-[300px]">
+<div class="absolute inset-0 bg-gradient-to-br from-tertiary/5 to-transparent z-0 pointer-events-none"></div>
+<div class="flex justify-between items-start mb-6 relative z-20">
+<span class="font-label-mono text-label-mono text-on-surface-variant bg-surface-dim px-3 py-1 rounded-md border border-outline-variant/30">
+                            Oct 15, 2023 • 01:22 AM
+                        </span>
+<div class="flex items-center gap-2 font-label-mono text-label-mono text-tertiary bg-tertiary/10 px-3 py-1 rounded-md border border-tertiary/20">
+<span class="material-symbols-outlined text-[14px]">memory</span>
+                            Smart Contract
+                        </div>
+</div>
+<h3 class="font-headline-lg text-headline-lg text-on-surface mb-4 leading-tight relative z-20 group-hover:text-tertiary transition-colors">
+                        Deploying the Sentiment Oracle
+                    </h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant line-clamp-3 mb-6 flex-grow relative z-20">
+                        Code compiled successfully. The logic is sound, aggregating social chatter and on-chain velocity. If this works, I'll have an edge before the crowd realizes the shift. Deployment gas was painful, but necessary.
+                    </p>
+<div class="mt-auto border-t border-outline-variant/20 pt-4 flex justify-between items-center relative z-20">
+<span class="font-label-mono text-[10px] text-outline font-bold text-tertiary">TX: 0x4a12...ef88</span>
+<button class="text-tertiary hover:text-tertiary-fixed transition-colors">
+<span class="material-symbols-outlined">terminal</span>
+</button>
+</div>
+</article>
+</div>
+</div>
+</main>
+</body></html>

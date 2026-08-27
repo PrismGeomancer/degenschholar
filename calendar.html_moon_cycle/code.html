@@ -1,0 +1,343 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>THE MOON CYCLE - Degenerate Scholar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#151312",
+                        "primary-container": "#2c1810",
+                        "secondary-fixed-dim": "#d4c69f",
+                        "inverse-primary": "#74584e",
+                        "surface-container": "#221f1e",
+                        "inverse-on-surface": "#33302e",
+                        "primary-fixed-dim": "#e3bfb2",
+                        "on-secondary-fixed": "#221b03",
+                        "secondary": "#d4c69f",
+                        "outline": "#9c8e89",
+                        "on-background": "#e8e1df",
+                        "primary": "#e3bfb2",
+                        "on-surface": "#e8e1df",
+                        "tertiary-container": "#2c1900",
+                        "on-surface-variant": "#d3c3be",
+                        "outline-variant": "#504440",
+                        "background": "#151312",
+                        "on-primary-fixed": "#2a170f",
+                        "surface-tint": "#e3bfb2",
+                        "primary-fixed": "#ffdbce",
+                        "error": "#ffb4ab",
+                        "on-primary-container": "#9e7e73",
+                        "secondary-container": "#52482b",
+                        "surface-container-high": "#2d2928",
+                        "on-secondary-container": "#c5b892",
+                        "error-container": "#93000a",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary": "#462a00",
+                        "on-secondary": "#383015",
+                        "on-primary": "#422b22",
+                        "surface-container-lowest": "#100e0d",
+                        "tertiary-fixed": "#ffddb6",
+                        "on-error": "#690005",
+                        "on-tertiary-fixed-variant": "#643f00",
+                        "on-secondary-fixed-variant": "#4f4629",
+                        "inverse-surface": "#e8e1df",
+                        "surface": "#151312",
+                        "surface-container-highest": "#383433",
+                        "surface-container-low": "#1e1b1a",
+                        "surface-bright": "#3c3837",
+                        "on-tertiary-container": "#b87702",
+                        "secondary-fixed": "#f0e2ba",
+                        "on-primary-fixed-variant": "#5a4137",
+                        "on-tertiary-fixed": "#2a1800",
+                        "tertiary": "#ffb95a",
+                        "surface-variant": "#383433",
+                        "tertiary-fixed-dim": "#ffb95a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "40px",
+                        "container-padding": "24px",
+                        "unit": "8px",
+                        "stack-gap": "16px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Be Vietnam Pro"],
+                        "label-caps": ["Be Vietnam Pro"],
+                        "label-mono": ["Space Mono"],
+                        "headline-lg-mobile": ["Anton"],
+                        "display-degen": ["Anton"],
+                        "body-md": ["Be Vietnam Pro"],
+                        "headline-lg": ["Anton"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.2", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "label-mono": ["12px", { "lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["28px", { "lineHeight": "1.2", "fontWeight": "400" }],
+                        "display-degen": ["48px", { "lineHeight": "1.1", "letterSpacing": "0.02em", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .amber-glow-shadow {
+            box-shadow: 0 10px 40px -10px rgba(255, 179, 71, 0.15);
+        }
+        .streak-line {
+            position: absolute;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, #FFB347, transparent);
+            top: 50%;
+            left: -10px;
+            right: -10px;
+            z-index: 0;
+            opacity: 0.6;
+            pointer-events: none;
+        }
+        .crypto-badge {
+            font-family: 'Space Mono', monospace;
+            font-size: 10px;
+            letter-spacing: 0.05em;
+        }
+    </style>
+<script src="../navbar.js" defer></script>
+</head>
+<body data-nav-page="moon-cycle" class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col md:flex-row antialiased selection:bg-tertiary selection:text-on-tertiary overflow-x-hidden">
+<!-- TopAppBar (Mobile Only) -->
+<header class="md:hidden fixed top-0 w-full z-50 flex justify-between items-center px-container-padding h-16 bg-surface-dim/80 backdrop-blur-xl border-b border-outline-variant/30 shadow-[0_0_20px_rgba(255,179,71,0.1)]">
+<div class="font-display-degen text-display-degen text-primary tracking-tight text-2xl">Degenerate Scholar</div>
+<div class="flex items-center gap-stack-gap">
+<button aria-label="Wallet" class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">account_balance_wallet</span>
+</button>
+<button aria-label="Network" class="text-on-surface-variant hover:text-primary transition-colors duration-200 active:scale-95 transition-transform">
+<span class="material-symbols-outlined">sensors</span>
+</button>
+<img alt="Scholar Logo" class="w-8 h-8 rounded-full border-2 border-primary object-cover bg-white" src="https://lh3.googleusercontent.com/aida/AEtjO1U9TleBg84dw7tzCZB7coNVH14wB1QVRSMsBLeiHInL6C0vJn06MYGFpMiCZZVavRob0k3qmYdPbf8YD6Mvi68N4-ygWfSGmhC-LexvdM5WYTpc7ghvxeTDRZTYtWViFzi0SvmH-cnA56sGLhAWUB86nI-6CfkHxdkaWZVa1aXb7o7s9BxYb6q_EwjXBFoK_6-PDhsvBUPTZ2olXqVbt1Ab0E2StAty9F4jocT6xoiiN82UcsXlNEVhgj3A">
+</div>
+</header>
+<!-- SideNavBar (Desktop Only) -->
+<nav class="hidden md:flex flex-col fixed left-0 top-0 h-full p-6 z-40 gap-section-gap w-64 bg-surface-container shadow-[10px_0_30px_rgba(0,0,0,0.5)] rounded-r-lg border-r border-outline-variant/20 shadow-lg shadow-primary/5">
+<div class="flex flex-col gap-unit">
+<div class="font-display-degen text-primary text-2xl">Degen Scholar</div>
+<div class="flex items-center gap-stack-gap mt-4">
+<img alt="Degen Scholar Logo" class="w-12 h-12 rounded-full border-2 border-primary object-cover bg-white" src="https://lh3.googleusercontent.com/aida/AEtjO1U9TleBg84dw7tzCZB7coNVH14wB1QVRSMsBLeiHInL6C0vJn06MYGFpMiCZZVavRob0k3qmYdPbf8YD6Mvi68N4-ygWfSGmhC-LexvdM5WYTpc7ghvxeTDRZTYtWViFzi0SvmH-cnA56sGLhAWUB86nI-6CfkHxdkaWZVa1aXb7o7s9BxYb6q_EwjXBFoK_6-PDhsvBUPTZ2olXqVbt1Ab0E2StAty9F4jocT6xoiiN82UcsXlNEVhgj3A">
+<div class="flex flex-col">
+<span class="font-headline-lg text-headline-lg text-sm text-on-surface">Degen Scholar</span>
+<span class="font-label-caps text-label-caps text-tertiary">Writing Streak: 5 Days</span>
+</div>
+</div>
+<a class="mt-6 bg-[#FFB347] text-[#2a170f] rounded-full py-3 px-6 font-headline-lg text-sm tracking-wider uppercase hover:shadow-[0_0_15px_rgba(255,179,71,0.4)] transition-all active:scale-95 text-center block" href="../editor.html_journal/code.html">New Entry</a>
+</div>
+<div class="flex-1 flex flex-col gap-2 mt-section-gap">
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high rounded-xl hover:text-primary transition-all active:scale-[0.98]" href="../index.html_dashboard/code.html">
+<span class="material-symbols-outlined">coffee</span>
+<span class="font-label-caps text-label-caps">Dashboard</span>
+</a>
+<a class="bg-primary-container text-primary rounded-xl font-bold flex items-center gap-stack-gap px-4 py-3 shadow-[0_4px_20px_rgba(0,0,0,0.2)]" href="../calendar.html_moon_cycle/code.html">
+<span class="material-symbols-outlined">dark_mode</span>
+<span class="font-label-caps text-label-caps">Calendar</span>
+</a>
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high rounded-xl hover:text-primary transition-all active:scale-[0.98]" href="../editor.html_journal/code.html">
+<span class="material-symbols-outlined">edit_note</span>
+<span class="font-label-caps text-label-caps">Editor</span>
+</a>
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high rounded-xl hover:text-primary transition-all active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-label-caps text-label-caps">Settings</span>
+</a>
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high rounded-xl hover:text-primary transition-all active:scale-[0.98]" href="../portfolio.html_minted_portfolio/code.html"><span class="material-symbols-outlined">account_balance</span><span class="font-label-caps text-label-caps">Portfolio</span></a><a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high rounded-xl hover:text-primary transition-all active:scale-[0.98]" href="../feed.html_coffee_shop/code.html"><span class="material-symbols-outlined">local_cafe</span><span class="font-label-caps text-label-caps">Coffee Shop</span></a></div>
+<div class="flex flex-col gap-2 border-t border-outline-variant/30 pt-stack-gap">
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high rounded-xl hover:text-primary transition-all active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined">help</span>
+<span class="font-label-caps text-label-caps">Support</span>
+</a>
+<a class="text-on-surface-variant flex items-center gap-stack-gap px-4 py-3 hover:bg-surface-container-high rounded-xl hover:text-primary transition-all active:scale-[0.98]" href="#">
+<span class="material-symbols-outlined">logout</span>
+<span class="font-label-caps text-label-caps">Logout</span>
+</a>
+</div>
+</nav>
+<!-- Main Canvas -->
+<main class="flex-1 flex flex-col md:ml-64 pt-20 md:pt-10 px-container-padding max-w-[1024px] mx-auto w-full gap-section-gap pb-section-gap">
+<!-- Header -->
+<header class="flex flex-col md:flex-row md:items-end justify-between gap-stack-gap">
+<div>
+<h1 class="font-display-degen text-display-degen md:text-6xl text-primary tracking-tighter uppercase">THE MOON CYCLE</h1>
+<p class="font-body-md text-on-surface-variant max-w-lg mt-2">Track your narrative momentum. Align your insights with market sentiment.</p>
+</div>
+<div class="flex gap-2">
+<div class="bg-surface-container px-4 py-2 rounded-full border border-outline-variant/50 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-mono text-label-mono text-tertiary">STREAK: 5 DAYS</span>
+</div>
+</div>
+</header>
+<!-- Content Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-stack-gap">
+<!-- Calendar Section (Spans 2 columns) -->
+<section class="lg:col-span-2 bg-surface-container rounded-3xl p-6 md:p-8 border border-outline-variant/20 amber-glow-shadow relative overflow-hidden">
+<!-- Decorative background elements -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-tertiary/5 rounded-full blur-[60px] pointer-events-none"></div>
+<div class="flex justify-between items-center mb-8 relative z-10">
+<h2 class="font-headline-lg text-headline-lg text-primary">OCTOBER</h2>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full border border-outline-variant/50 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-primary transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-outline-variant/50 flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high hover:text-primary transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Calendar Grid -->
+<div class="grid grid-cols-7 gap-y-6 gap-x-2 text-center relative z-10">
+<!-- Days of Week -->
+<div class="font-label-caps text-label-caps text-outline pb-4">SUN</div>
+<div class="font-label-caps text-label-caps text-outline pb-4">MON</div>
+<div class="font-label-caps text-label-caps text-outline pb-4">TUE</div>
+<div class="font-label-caps text-label-caps text-outline pb-4">WED</div>
+<div class="font-label-caps text-label-caps text-outline pb-4">THU</div>
+<div class="font-label-caps text-label-caps text-outline pb-4">FRI</div>
+<div class="font-label-caps text-label-caps text-outline pb-4">SAT</div>
+<!-- Week 1 (Empty start) -->
+<div class="aspect-square flex flex-col items-center justify-center p-1"></div>
+<div class="aspect-square flex flex-col items-center justify-center p-1"></div>
+<!-- Days -->
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative">
+<span class="font-label-mono text-label-mono text-on-surface-variant group-hover:text-primary transition-colors">1</span>
+<span class="text-xl mt-1 opacity-50 group-hover:opacity-100 transition-opacity">☕</span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative">
+<span class="font-label-mono text-label-mono text-on-surface-variant group-hover:text-primary transition-colors">2</span>
+<span class="text-xl mt-1 opacity-50 group-hover:opacity-100 transition-opacity">🚀</span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative">
+<span class="font-label-mono text-label-mono text-on-surface-variant group-hover:text-primary transition-colors">3</span>
+<span class="text-xl mt-1 opacity-50 group-hover:opacity-100 transition-opacity">🌕</span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative">
+<span class="font-label-mono text-label-mono text-on-surface-variant group-hover:text-primary transition-colors">4</span>
+<span class="text-xl mt-1 opacity-50 group-hover:opacity-100 transition-opacity">😴</span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative">
+<span class="font-label-mono text-label-mono text-on-surface-variant group-hover:text-primary transition-colors">5</span>
+<span class="text-xl mt-1 opacity-50 group-hover:opacity-100 transition-opacity">☕</span>
+</div>
+<!-- Week 2 (Streak starts here) -->
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative">
+<span class="font-label-mono text-label-mono text-on-surface-variant group-hover:text-primary transition-colors">6</span>
+<span class="text-xl mt-1 opacity-50 group-hover:opacity-100 transition-opacity">😴</span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative">
+<span class="font-label-mono text-label-mono text-on-surface-variant group-hover:text-primary transition-colors">7</span>
+</div>
+<!-- Streak Days -->
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative z-10">
+<div class="streak-line w-[150%] left-1/2"></div>
+<div class="w-full h-full bg-primary-container/40 rounded-xl border border-tertiary/30 flex flex-col items-center justify-center relative z-10 backdrop-blur-sm">
+<span class="font-label-mono text-label-mono text-tertiary font-bold">8</span>
+<span class="text-xl mt-1 drop-shadow-[0_0_10px_rgba(255,179,71,0.8)]">🚀</span>
+</div>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative z-10">
+<div class="streak-line w-[150%] left-[-50%]"></div>
+<div class="w-full h-full bg-primary-container/40 rounded-xl border border-tertiary/30 flex flex-col items-center justify-center relative z-10 backdrop-blur-sm">
+<span class="font-label-mono text-label-mono text-tertiary font-bold">9</span>
+<span class="text-xl mt-1 drop-shadow-[0_0_10px_rgba(255,179,71,0.8)]">🚀</span>
+</div>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative z-10">
+<div class="streak-line w-[150%] left-[-50%]"></div>
+<div class="w-full h-full bg-primary-container/40 rounded-xl border border-tertiary/30 flex flex-col items-center justify-center relative z-10 backdrop-blur-sm shadow-[0_0_15px_rgba(255,179,71,0.15)]">
+<span class="font-label-mono text-label-mono text-tertiary font-bold">10</span>
+<span class="text-xl mt-1 drop-shadow-[0_0_10px_rgba(255,179,71,0.8)]">🌕</span>
+</div>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative z-10">
+<div class="streak-line w-[150%] left-[-50%]"></div>
+<div class="w-full h-full bg-primary-container/40 rounded-xl border border-tertiary/30 flex flex-col items-center justify-center relative z-10 backdrop-blur-sm">
+<span class="font-label-mono text-label-mono text-tertiary font-bold">11</span>
+<span class="text-xl mt-1 drop-shadow-[0_0_10px_rgba(255,179,71,0.8)]">☕</span>
+</div>
+</div>
+<!-- Today -->
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative z-10">
+<div class="streak-line w-[50%] left-[-50%]"></div>
+<div class="w-full h-full bg-tertiary text-on-tertiary rounded-xl border-2 border-tertiary flex flex-col items-center justify-center relative z-10 shadow-[0_0_20px_rgba(255,179,71,0.3)] transform scale-110">
+<span class="font-label-mono text-label-mono font-bold">12</span>
+<span class="text-xl mt-1">🚀</span>
+</div>
+</div>
+<!-- Future Days -->
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative">
+<span class="font-label-mono text-label-mono text-on-surface-variant/30">13</span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative">
+<span class="font-label-mono text-label-mono text-on-surface-variant/30">14</span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative">
+<span class="font-label-mono text-label-mono text-on-surface-variant/30">15</span>
+</div>
+<div class="aspect-square flex flex-col items-center justify-center p-1 group cursor-pointer relative">
+<span class="font-label-mono text-label-mono text-on-surface-variant/30">16</span>
+</div>
+</div>
+</section>
+<!-- Insights Panel -->
+<aside class="flex flex-col gap-stack-gap">
+<!-- Insight Card 1 -->
+<div class="bg-surface-container rounded-3xl p-6 border border-outline-variant/20 relative overflow-hidden group hover:border-tertiary/40 transition-colors">
+<div class="absolute top-4 right-4 crypto-badge text-tertiary bg-tertiary/10 px-2 py-1 rounded">VOL: HIGH</div>
+<div class="w-12 h-12 bg-primary-container rounded-xl flex items-center justify-center mb-4 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+</div>
+<h3 class="font-headline-lg text-xl text-primary mb-2">BULLISH SENTIMENT</h3>
+<p class="font-body-md text-on-surface-variant leading-relaxed">
+                        Data suggests a strong correlation. <strong class="text-on-surface">You are most bullish on Tuesdays.</strong> Prepare drafts accordingly.
+                    </p>
+</div>
+<!-- Insight Card 2 (Word Count) -->
+<div class="bg-surface-container-high rounded-3xl p-6 border border-outline-variant/20 relative overflow-hidden shadow-inner group">
+<div class="absolute -right-10 -bottom-10 text-9xl opacity-5 font-display-degen group-hover:opacity-10 transition-opacity">#</div>
+<h3 class="font-label-caps text-label-caps text-outline mb-1">TOTAL WORDS MINTED</h3>
+<div class="font-display-degen text-4xl text-tertiary tracking-tight drop-shadow-[0_2px_10px_rgba(255,179,71,0.2)]">
+                        420,690
+                    </div>
+<!-- Micro Chart -->
+<div class="mt-6 flex items-end gap-1 h-12">
+<div class="w-full bg-primary/20 rounded-t-sm h-[30%]"></div>
+<div class="w-full bg-primary/30 rounded-t-sm h-[45%]"></div>
+<div class="w-full bg-primary/40 rounded-t-sm h-[20%]"></div>
+<div class="w-full bg-primary/50 rounded-t-sm h-[60%]"></div>
+<div class="w-full bg-primary/60 rounded-t-sm h-[80%]"></div>
+<div class="w-full bg-tertiary rounded-t-sm h-[100%] shadow-[0_0_8px_rgba(255,179,71,0.5)]"></div>
+</div>
+</div>
+<!-- Action Area -->
+<div class="mt-auto pt-4 flex flex-col gap-3">
+<button class="w-full border-2 border-[#d3c3be] text-[#e8e1df] rounded-full py-4 font-headline-lg text-sm tracking-wider uppercase hover:bg-surface-container-high transition-colors text-center">
+                        View Archives
+                    </button>
+</div>
+</aside>
+</div>
+</main>
+</body></html>
